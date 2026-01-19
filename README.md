@@ -74,11 +74,3 @@ npm run dev
 
 - [Data Model (ER Diagram)](./DATA_MODEL.md)
 - [API Testing Guide](./TESTING.md)
-
-## Stretch Goal / Improvements
-
-1. **Email Validation**: Frontend and backend validation
-2. **Email Uniqueness**: Prevents duplicate emails
-3. **Input Sanitization**: Trims whitespace
-4. **Responsive Design**: Works on mobile and desktop
-5. **Error Handling**: Comprehensive error messages
