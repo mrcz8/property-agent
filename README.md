@@ -1,4 +1,4 @@
-# Property Agent Management System
+# Property Agent
 
 A fullstack application built with TypeScript for managing property agents.
 
@@ -74,7 +74,6 @@ npm run dev
 
 - [Data Model (ER Diagram)](./DATA_MODEL.md)
 - [API Testing Guide](./TESTING.md)
-- [Error Handling Strategy](./ERROR_HANDLING.md)
 
 ## Stretch Goal / Improvements
 
